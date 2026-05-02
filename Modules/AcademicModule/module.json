@@ -1,0 +1,11 @@
+{
+    "name": "AcademicModule",
+    "alias": "academicmodule",
+    "description": "Academic management module for classes, sections, subjects, and academic sessions",
+    "keywords": [],
+    "priority": 1,
+    "providers": [
+        "Modules\\AcademicModule\\app\\Providers\\AcademicModuleServiceProvider"
+    ],
+    "files": []
+}

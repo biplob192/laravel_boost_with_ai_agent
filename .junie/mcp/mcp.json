@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "D:\\laragon\\bin\\php\\php-8.2.1-Win32-vs16-x64\\php.exe",
+            "args": [
+                "C:\\Users\\ASUS\\OneDrive\\Desktop\\Test_AI_Agents\\Test_Laravel_Boost_with_RooCode\\test_boost_with_roocode\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}

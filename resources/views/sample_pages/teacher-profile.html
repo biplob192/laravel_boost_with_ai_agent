@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Profile | EduFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="text-slate-800">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="fixed top-0 left-0 h-full w-64 bg-white border-r border-slate-200 z-50 transition-transform -translate-x-full lg:translate-x-0">
+        <div class="p-6">
+            <div class="flex items-center gap-2 mb-10">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">E</div>
+                <span class="text-xl font-bold tracking-tight">EduFlow</span>
+            </div>
+
+            <nav class="space-y-1">
+                <a href="index.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="layout-dashboard" class="w-5 h-5"></i> Dashboard
+                </a>
+                <a href="students.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="users" class="w-5 h-5"></i> Students
+                </a>
+                <a href="teachers.html" class="nav-link active flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium">
+                    <i data-lucide="user-square-2" class="w-5 h-5"></i> Teachers
+                </a>
+                <a href="attendance.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="clipboard-check" class="w-5 h-5"></i> Attendance
+                </a>
+                <a href="classes.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="graduation-cap" class="w-5 h-5"></i> Classes
+                </a>
+                <a href="exams.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="file-text" class="w-5 h-5"></i> Exams
+                </a>
+                <a href="library.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="library" class="w-5 h-5"></i> Library
+                </a>
+                <a href="transport.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="bus" class="w-5 h-5"></i> Transport
+                </a>
+                <a href="fees.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="credit-card" class="w-5 h-5"></i> Fees
+                </a>
+                <a href="events.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="calendar" class="w-5 h-5"></i> Events
+                </a>
+                <a href="reports.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="bar-chart-3" class="w-5 h-5"></i> Reports
+                </a>
+                <div class="pt-10">
+                    <a href="settings.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                        <i data-lucide="settings" class="w-5 h-5"></i> Settings
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="lg:ml-64 min-h-screen">
+        <!-- Header -->
+        <header class="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-4 lg:px-8 sticky top-0 z-40">
+            <div class="flex items-center gap-4">
+                <button id="sidebarToggle" class="lg:hidden p-2 hover:bg-slate-100 rounded-lg">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+                <div class="text-sm font-medium text-slate-500">
+                    <a href="teachers.html" class="hover:text-blue-600">Teachers</a>
+                    <span class="mx-2">/</span>
+                    <span class="text-slate-900">Sarah Miller</span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors flex items-center gap-2">
+                    <i data-lucide="edit-3" class="w-4 h-4"></i> Edit Profile
+                </button>
+            </div>
+        </header>
+
+        <!-- Profile Body -->
+        <div class="p-4 lg:p-8">
+            <!-- Profile Header Card -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden mb-8">
+                <div class="h-32 bg-gradient-to-r from-blue-600 to-indigo-600"></div>
+                <div class="px-8 pb-8">
+                    <div class="flex flex-col md:flex-row items-end gap-6 -mt-12 mb-6">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+Miller&background=random&size=128" class="w-32 h-32 rounded-2xl border-4 border-white shadow-md object-cover bg-white">
+                        <div class="flex-1 pb-2">
+                            <h1 class="text-3xl font-bold text-slate-900">Sarah Miller</h1>
+                            <p class="text-blue-600 font-medium flex items-center gap-2">
+                                <i data-lucide="graduation-cap" class="w-4 h-4"></i> Senior Mathematics Teacher
+                            </p>
+                        </div>
+                        <div class="flex gap-3 pb-2">
+                            <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors">
+                                <i data-lucide="mail" class="w-5 h-5 text-slate-600"></i>
+                            </button>
+                            <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors">
+                                <i data-lucide="phone" class="w-5 h-5 text-slate-600"></i>
+                            </button>
+                            <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors">
+                                <i data-lucide="share-2" class="w-5 h-5 text-slate-600"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-slate-100 pt-8">
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1">Department</p>
+                            <p class="font-semibold text-slate-700">Mathematics</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1">Experience</p>
+                            <p class="font-semibold text-slate-700">8 Years</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1">Joining Date</p>
+                            <p class="font-semibold text-slate-700">Aug 15, 2018</p>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1">Employee ID</p>
+                            <p class="font-semibold text-slate-700">#TCH-2023-042</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column: Details -->
+                <div class="space-y-8">
+                    <!-- Contact Info -->
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                        <h3 class="font-bold mb-4 flex items-center gap-2">
+                            <i data-lucide="info" class="w-5 h-5 text-blue-600"></i> Contact Information
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-slate-50 rounded-lg flex items-center justify-center">
+                                    <i data-lucide="mail" class="w-4 h-4 text-slate-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Email Address</p>
+                                    <p class="text-sm font-medium">sarah.miller@eduflow.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-slate-50 rounded-lg flex items-center justify-center">
+                                    <i data-lucide="phone" class="w-4 h-4 text-slate-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Phone Number</p>
+                                    <p class="text-sm font-medium">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 bg-slate-50 rounded-lg flex items-center justify-center">
+                                    <i data-lucide="map-pin" class="w-4 h-4 text-slate-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500">Location</p>
+                                    <p class="text-sm font-medium">Greenwood Avenue, NY</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                        <h3 class="font-bold mb-4 flex items-center gap-2">
+                            <i data-lucide="book-open" class="w-5 h-5 text-blue-600"></i> Education
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-blue-100 pl-4 py-1">
+                                <p class="text-sm font-bold">M.Sc in Mathematics</p>
+                                <p class="text-xs text-slate-500">University of Education • 2016</p>
+                            </div>
+                            <div class="border-l-2 border-blue-100 pl-4 py-1">
+                                <p class="text-sm font-bold">B.Sc in Mathematics</p>
+                                <p class="text-xs text-slate-500">State University • 2014</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Classes & Activity -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Biography -->
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                        <h3 class="font-bold mb-4">Biography</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Sarah is a dedicated Mathematics educator with over 8 years of experience in secondary education. She specializes in Calculus and Advanced Algebra, focusing on making complex concepts accessible and engaging for students. She has been awarded "Teacher of the Year" twice for her innovative teaching methods and commitment to student success.
+                        </p>
+                    </div>
+
+                    <!-- Assigned Classes -->
+                    <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                        <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+                            <h3 class="font-bold">Assigned Classes</h3>
+                            <span class="text-xs font-bold text-slate-500 bg-slate-100 px-2 py-1 rounded">Semester 1, 2023</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="bg-slate-50 text-slate-500 uppercase text-xs">
+                                    <tr>
+                                        <th class="px-6 py-3 font-semibold">Class Name</th>
+                                        <th class="px-6 py-3 font-semibold">Subject</th>
+                                        <th class="px-6 py-3 font-semibold">Students</th>
+                                        <th class="px-6 py-3 font-semibold">Schedule</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100">
+                                    <tr>
+                                        <td class="px-6 py-4 font-medium">Grade 10-A</td>
+                                        <td class="px-6 py-4">Algebra II</td>
+                                        <td class="px-6 py-4">32 Students</td>
+                                        <td class="px-6 py-4 text-slate-500">Mon, Wed 09:00 AM</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-6 py-4 font-medium">Grade 12-B</td>
+                                        <td class="px-6 py-4">Calculus BC</td>
+                                        <td class="px-6 py-4">24 Students</td>
+                                        <td class="px-6 py-4 text-slate-500">Tue, Thu 11:30 AM</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-6 py-4 font-medium">Grade 11-C</td>
+                                        <td class="px-6 py-4">Trigonometry</td>
+                                        <td class="px-6 py-4">28 Students</td>
+                                        <td class="px-6 py-4 text-slate-500">Friday 10:00 AM</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Performance Stats -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                            <h4 class="text-sm font-bold text-slate-500 mb-4 uppercase tracking-wider">Average Student Grade</h4>
+                            <div class="flex items-center gap-4">
+                                <div class="text-4xl font-bold text-blue-600">88%</div>
+                                <div class="flex-1">
+                                    <div class="w-full bg-slate-100 h-2 rounded-full">
+                                        <div class="bg-blue-600 h-2 rounded-full" style="width: 88%"></div>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-2">+4% from last semester</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                            <h4 class="text-sm font-bold text-slate-500 mb-4 uppercase tracking-wider">Attendance Rate</h4>
+                            <div class="flex items-center gap-4">
+                                <div class="text-4xl font-bold text-emerald-600">96%</div>
+                                <div class="flex-1">
+                                    <div class="w-full bg-slate-100 h-2 rounded-full">
+                                        <div class="bg-emerald-600 h-2 rounded-full" style="width: 96%"></div>
+                                    </div>
+                                    <p class="text-xs text-slate-500 mt-2">Highly consistent</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

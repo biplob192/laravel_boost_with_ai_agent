@@ -1,0 +1,7 @@
+{
+    "AuthModule": true,
+    "CoreModule": true,
+    "AcademicModule": true,
+    "UserModule": true,
+    "ExamModule": true
+}

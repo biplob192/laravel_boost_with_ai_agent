@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Tailwind Table</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for better UX on mobile */
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+        <!-- Header -->
+        <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+            <h2 class="text-xl font-semibold text-gray-800">User Management</h2>
+            <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm transition-colors">
+                Add User
+            </button>
+        </div>
+
+        <!-- Table Wrapper (Responsive) -->
+        <div class="overflow-x-auto custom-scrollbar">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-gray-50 text-gray-600 uppercase text-xs font-medium tracking-wider">
+                        <th class="px-6 py-4 border-b">Name</th>
+                        <th class="px-6 py-4 border-b">Role</th>
+                        <th class="px-6 py-4 border-b">Status</th>
+                        <th class="px-6 py-4 border-b">Email</th>
+                        <th class="px-6 py-4 border-b text-right">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                    <!-- Row 1 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="flex items-center">
+                                <div class="h-10 w-10 flex-shrink-0 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold">JD</div>
+                                <div class="ml-4">
+                                    <div class="text-sm font-medium text-gray-900">John Doe</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 font-medium">Administrator</td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="px-2 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-700">Active</span>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">john.doe@example.com</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-right relative">
+                            <button onclick="toggleMenu(event, 'menu-1')" class="p-2 hover:bg-gray-200 rounded-full focus:outline-none transition-colors">
+                                <svg class="w-5 h-5 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"></path>
+                                </svg>
+                            </button>
+                            <!-- Dropdown -->
+                            <div id="menu-1" class="hidden absolute right-6 top-12 w-48 bg-white border border-gray-200 rounded-md shadow-lg z-10">
+                                <div class="py-1">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">View Profile</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Edit User</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Permissions</a>
+                                    <hr class="my-1 border-gray-100">
+                                    <a href="#" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50">Delete</a>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Row 2 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="flex items-center">
+                                <div class="h-10 w-10 flex-shrink-0 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center font-bold">JS</div>
+                                <div class="ml-4">
+                                    <div class="text-sm font-medium text-gray-900">Jane Smith</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 font-medium">Editor</td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="px-2 py-1 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-700">Pending</span>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">jane.s@example.com</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-right relative">
+                            <button onclick="toggleMenu(event, 'menu-2')" class="p-2 hover:bg-gray-200 rounded-full focus:outline-none transition-colors">
+                                <svg class="w-5 h-5 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"></path>
+                                </svg>
+                            </button>
+                            <div id="menu-2" class="hidden absolute right-6 top-12 w-48 bg-white border border-gray-200 rounded-md shadow-lg z-10">
+                                <div class="py-1">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">View Profile</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Edit User</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Permissions</a>
+                                    <hr class="my-1 border-gray-100">
+                                    <a href="#" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50">Delete</a>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Row 3 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="flex items-center">
+                                <div class="h-10 w-10 flex-shrink-0 bg-green-100 text-green-600 rounded-full flex items-center justify-center font-bold">RB</div>
+                                <div class="ml-4">
+                                    <div class="text-sm font-medium text-gray-900">Robert Brown</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600 font-medium">Viewer</td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="px-2 py-1 text-xs font-semibold rounded-full bg-red-100 text-red-700">Inactive</span>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">robert.b@example.com</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-right relative">
+                            <button onclick="toggleMenu(event, 'menu-3')" class="p-2 hover:bg-gray-200 rounded-full focus:outline-none transition-colors">
+                                <svg class="w-5 h-5 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"></path>
+                                </svg>
+                            </button>
+                            <div id="menu-3" class="hidden absolute right-6 top-12 w-48 bg-white border border-gray-200 rounded-md shadow-lg z-10">
+                                <div class="py-1">
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">View Profile</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Edit User</a>
+                                    <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Permissions</a>
+                                    <hr class="my-1 border-gray-100">
+                                    <a href="#" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50">Delete</a>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Pagination -->
+        <div class="px-6 py-4 bg-gray-50 border-t border-gray-200 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <p class="text-sm text-gray-600">
+                Showing <span class="font-medium">1</span> to <span class="font-medium">3</span> of <span class="font-medium">32</span> entries
+            </p>
+            <div class="flex items-center space-x-2">
+                <button class="px-3 py-1 border border-gray-300 rounded-md text-sm text-gray-600 hover:bg-white disabled:opacity-50 transition-colors" disabled>Previous</button>
+                <button class="px-3 py-1 bg-blue-600 text-white rounded-md text-sm hover:bg-blue-700 transition-colors">1</button>
+                <button class="px-3 py-1 border border-gray-300 rounded-md text-sm text-gray-600 hover:bg-white transition-colors">2</button>
+                <button class="px-3 py-1 border border-gray-300 rounded-md text-sm text-gray-600 hover:bg-white transition-colors">3</button>
+                <button class="px-3 py-1 border border-gray-300 rounded-md text-sm text-gray-600 hover:bg-white transition-colors">Next</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu(event, menuId) {
+            event.stopPropagation();
+            const menus = document.querySelectorAll('[id^="menu-"]');
+            menus.forEach(menu => {
+                if (menu.id === menuId) {
+                    menu.classList.toggle('hidden');
+                } else {
+                    menu.classList.add('hidden');
+                }
+            });
+        }
+
+        // Close menu when clicking outside
+        window.onclick = function() {
+            const menus = document.querySelectorAll('[id^="menu-"]');
+            menus.forEach(menu => {
+                menu.classList.add('hidden');
+            });
+        };
+    </script>
+</body>
+</html>

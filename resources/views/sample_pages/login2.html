@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | EduFlow Bootstrap</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .login-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            background: white;
+        }
+        .logo-square {
+            width: 48px;
+            height: 48px;
+            background-color: #2563eb;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .icon-wrapper {
+            position: relative;
+        }
+        .icon-wrapper i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+            pointer-events: none;
+        }
+        .form-control-custom {
+            padding-left: 2.75rem !important;
+            padding-top: 0.75rem;
+            padding-bottom: 0.75rem;
+            border-radius: 0.75rem;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+        .form-control-custom:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+            outline: none;
+        }
+        .btn-login {
+            background-color: #2563eb;
+            border: none;
+            padding: 0.75rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            color: white;
+            transition: all 0.2s ease;
+        }
+        .btn-login:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-5 col-xl-4">
+                
+                <!-- Branding -->
+                <div class="text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+                        <div class="logo-square">E</div>
+                        <span class="h2 mb-0 fw-bold">EduFlow</span>
+                    </div>
+                    <h1 class="h4 fw-bold text-dark">Welcome Back</h1>
+                    <p class="text-muted">Enter your credentials to continue</p>
+                </div>
+
+                <!-- Simple Login Card -->
+                <div class="card login-card p-2">
+                    <div class="card-body p-4">
+                        <form id="loginForm" action="index.html" method="POST">
+                            
+                            <!-- Email Field -->
+                            <div class="mb-4">
+                                <label for="email" class="form-label fw-bold small text-secondary">Email Address</label>
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-envelope"></i>
+                                    <input type="email" 
+                                           id="email" 
+                                           name="email" 
+                                           class="form-control form-control-custom" 
+                                           placeholder="admin@eduflow.com" 
+                                           autocomplete="email" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Password Field -->
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between">
+                                    <label for="password" class="form-label fw-bold small text-secondary">Password</label>
+                                    <a href="forgot-password.html" class="small fw-bold text-decoration-none">Forgot?</a>
+                                </div>
+                                <div class="icon-wrapper">
+                                    <i class="bi bi-lock"></i>
+                                    <input type="password" 
+                                           id="password" 
+                                           name="password" 
+                                           class="form-control form-control-custom" 
+                                           placeholder="••••••••" 
+                                           autocomplete="current-password" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" id="submitBtn" class="btn btn-login w-100 mb-3">
+                                Sign In
+                            </button>
+
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Demo Credentials -->
+                <div class="mt-4 p-3 bg-white rounded-3 border text-center shadow-sm">
+                    <p class="text-uppercase fw-bold text-primary mb-1" style="font-size: 0.7rem; letter-spacing: 0.1em;">Demo Credentials</p>
+                    <p class="small mb-0">admin@eduflow.com / <strong>admin123</strong></p>
+                </div>
+
+                <p class="text-center text-muted mt-4" style="font-size: 0.8rem;">
+                    &copy; 2026 EduFlow School Management.
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

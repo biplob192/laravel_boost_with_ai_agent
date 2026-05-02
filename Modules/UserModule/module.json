@@ -1,0 +1,9 @@
+{
+    "name": "UserModule",
+    "alias": "usermodule",
+    "description": "User management module for students, teachers, and parents",
+    "keywords": [],
+    "priority": 1,
+    "providers": ["Modules\\UserModule\\app\\Providers\\UserModuleServiceProvider"],
+    "files": []
+}

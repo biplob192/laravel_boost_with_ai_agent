@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fees Management | EduFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="text-slate-800">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="fixed top-0 left-0 h-full w-64 bg-white border-r border-slate-200 z-50 transition-transform -translate-x-full lg:translate-x-0">
+        <div class="p-6">
+            <div class="flex items-center gap-2 mb-10">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">E</div>
+                <span class="text-xl font-bold tracking-tight">EduFlow</span>
+            </div>
+
+            <nav class="space-y-1">
+                <a href="index.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="layout-dashboard" class="w-5 h-5"></i> Dashboard
+                </a>
+                <a href="students.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="users" class="w-5 h-5"></i> Students
+                </a>
+                <a href="teachers.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="user-square-2" class="w-5 h-5"></i> Teachers
+                </a>
+                <a href="attendance.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="clipboard-check" class="w-5 h-5"></i> Attendance
+                </a>
+                <a href="classes.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="graduation-cap" class="w-5 h-5"></i> Classes
+                </a>
+                <a href="exams.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="file-text" class="w-5 h-5"></i> Exams
+                </a>
+                <a href="library.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="library" class="w-5 h-5"></i> Library
+                </a>
+                <a href="transport.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="bus" class="w-5 h-5"></i> Transport
+                </a>
+                <a href="fees.html" class="nav-link active flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium">
+                    <i data-lucide="credit-card" class="w-5 h-5"></i> Fees
+                </a>
+                <a href="events.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="calendar" class="w-5 h-5"></i> Events
+                </a>
+                <a href="reports.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                    <i data-lucide="bar-chart-3" class="w-5 h-5"></i> Reports
+                </a>
+                <div class="pt-10">
+                    <a href="settings.html" class="nav-link flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 transition-colors">
+                        <i data-lucide="settings" class="w-5 h-5"></i> Settings
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="lg:ml-64 min-h-screen">
+        <!-- Header -->
+        <header class="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-4 lg:px-8 sticky top-0 z-40">
+            <div class="flex items-center gap-4">
+                <button id="sidebarToggle" class="lg:hidden p-2 hover:bg-slate-100 rounded-lg">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+                <div class="relative hidden sm:block">
+                    <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" placeholder="Search invoices..." class="pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-4 focus:ring-blue-500/10 focus:border-blue-500 w-64 lg:w-96 transition duration-200">
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="relative p-2 hover:bg-slate-100 rounded-full">
+                    <i data-lucide="bell" class="w-5 h-5"></i>
+                    <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
+                </button>
+                <div class="h-8 w-px bg-slate-200 mx-2"></div>
+                <div class="flex items-center gap-3">
+                    <div class="text-right hidden sm:block">
+                        <p class="text-sm font-semibold">Admin User</p>
+                        <p class="text-xs text-slate-500">Principal</p>
+                    </div>
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=2563eb&color=fff" alt="Avatar" class="w-9 h-9 rounded-full border border-slate-200">
+                </div>
+            </div>
+        </header>
+
+        <!-- Fees Body -->
+        <div class="p-4 lg:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                <div>
+                    <h1 class="text-2xl font-bold">Financial Overview</h1>
+                    <p class="text-slate-500">Track student fees, payments and school revenue.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button class="bg-white border border-slate-200 text-slate-600 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-slate-50 transition-colors flex items-center gap-2">
+                        <i data-lucide="file-text" class="w-4 h-4"></i> Reports
+                    </button>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/20 flex items-center gap-2">
+                        <i data-lucide="plus" class="w-4 h-4"></i> Create Invoice
+                    </button>
+                </div>
+            </div>
+
+            <!-- Financial Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <p class="text-sm text-slate-500 font-medium mb-1">Total Expected Revenue</p>
+                    <h3 class="text-2xl font-bold">$124,500.00</h3>
+                    <div class="flex items-center gap-2 mt-4 text-xs">
+                        <span class="text-emerald-600 font-bold bg-emerald-50 px-2 py-1 rounded-full">+8.2%</span>
+                        <span class="text-slate-400">vs last term</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm border-l-4 border-l-emerald-500">
+                    <p class="text-sm text-slate-500 font-medium mb-1">Collected Amount</p>
+                    <h3 class="text-2xl font-bold">$98,240.00</h3>
+                    <div class="w-full bg-slate-100 h-1.5 rounded-full mt-4">
+                        <div class="bg-emerald-500 h-full rounded-full" style="width: 79%"></div>
+                    </div>
+                    <p class="text-[10px] text-slate-400 mt-2 font-bold uppercase tracking-wider">79% of total</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm border-l-4 border-l-red-500">
+                    <p class="text-sm text-slate-500 font-medium mb-1">Outstanding Balance</p>
+                    <h3 class="text-2xl font-bold">$26,260.00</h3>
+                    <div class="flex items-center gap-2 mt-4 text-xs">
+                        <span class="text-red-600 font-bold bg-red-50 px-2 py-1 rounded-full">142 Invoices</span>
+                        <span class="text-slate-400">overdue</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction History -->
+            <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+                    <h3 class="font-bold">Recent Transactions</h3>
+                    <div class="flex items-center gap-2">
+                        <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50">
+                            <i data-lucide="filter" class="w-4 h-4 text-slate-500"></i>
+                        </button>
+                        <button class="p-2 border border-slate-200 rounded-lg hover:bg-slate-50">
+                            <i data-lucide="download" class="w-4 h-4 text-slate-500"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-slate-50 text-slate-500 uppercase text-xs">
+                            <tr>
+                                <th class="px-6 py-4 font-semibold">Invoice ID</th>
+                                <th class="px-6 py-4 font-semibold">Student</th>
+                                <th class="px-6 py-4 font-semibold">Category</th>
+                                <th class="px-6 py-4 font-semibold">Date</th>
+                                <th class="px-6 py-4 font-semibold">Amount</th>
+                                <th class="px-6 py-4 font-semibold">Status</th>
+                                <th class="px-6 py-4 font-semibold">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-medium text-blue-600">#INV-8842</td>
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=random" class="w-8 h-8 rounded-full">
+                                        <span class="font-medium">Alex Johnson</span>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-slate-600">Tuition Fee</td>
+                                <td class="px-6 py-4 text-slate-500">Oct 22, 2023</td>
+                                <td class="px-6 py-4 font-bold">$1,200.00</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 bg-green-100 text-green-700 rounded-full text-[10px] font-bold uppercase tracking-wider">Paid</span></td>
+                                <td class="px-6 py-4">
+                                    <button class="text-slate-400 hover:text-blue-600">
+                                        <i data-lucide="more-vertical" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-medium text-blue-600">#INV-8841</td>
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://ui-avatars.com/api/?name=Sarah+Williams&background=random" class="w-8 h-8 rounded-full">
+                                        <span class="font-medium">Sarah Williams</span>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-slate-600">Library Fund</td>
+                                <td class="px-6 py-4 text-slate-500">Oct 21, 2023</td>
+                                <td class="px-6 py-4 font-bold">$50.00</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded-full text-[10px] font-bold uppercase tracking-wider">Pending</span></td>
+                                <td class="px-6 py-4">
+                                    <button class="text-slate-400 hover:text-blue-600">
+                                        <i data-lucide="more-vertical" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-medium text-blue-600">#INV-8840</td>
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://ui-avatars.com/api/?name=Michael+Chen&background=random" class="w-8 h-8 rounded-full">
+                                        <span class="font-medium">Michael Chen</span>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-slate-600">Transport</td>
+                                <td class="px-6 py-4 text-slate-500">Oct 20, 2023</td>
+                                <td class="px-6 py-4 font-bold">$150.00</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 bg-red-100 text-red-700 rounded-full text-[10px] font-bold uppercase tracking-wider">Overdue</span></td>
+                                <td class="px-6 py-4">
+                                    <button class="text-slate-400 hover:text-blue-600">
+                                        <i data-lucide="more-vertical" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-medium text-blue-600">#INV-8839</td>
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="https://ui-avatars.com/api/?name=Emma+Wilson&background=random" class="w-8 h-8 rounded-full">
+                                        <span class="font-medium">Emma Wilson</span>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-slate-600">Tuition Fee</td>
+                                <td class="px-6 py-4 text-slate-500">Oct 19, 2023</td>
+                                <td class="px-6 py-4 font-bold">$1,200.00</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 bg-green-100 text-green-700 rounded-full text-[10px] font-bold uppercase tracking-wider">Paid</span></td>
+                                <td class="px-6 py-4">
+                                    <button class="text-slate-400 hover:text-blue-600">
+                                        <i data-lucide="more-vertical" class="w-5 h-5"></i>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="p-4 bg-slate-50 border-t border-slate-100 text-center">
+                    <button class="text-sm font-bold text-blue-600 hover:underline">View All Transactions</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

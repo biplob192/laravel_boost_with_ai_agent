@@ -1,0 +1,11 @@
+{
+    "name": "ExamModule",
+    "alias": "exammodule",
+    "description": "Exam management module for exams and grading",
+    "keywords": [],
+    "priority": 1,
+    "providers": [
+        "Modules\\ExamModule\\app\\Providers\\ExamModuleServiceProvider"
+    ],
+    "files": []
+}

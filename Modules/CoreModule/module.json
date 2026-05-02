@@ -1,0 +1,11 @@
+{
+    "name": "CoreModule",
+    "alias": "coremodule",
+    "description": "Core module for tenancy initialization, base controllers, and layout skeleton",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\CoreModule\\app\\Providers\\CoreModuleServiceProvider"
+    ],
+    "files": []
+}

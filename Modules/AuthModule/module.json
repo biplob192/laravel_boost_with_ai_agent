@@ -1,0 +1,11 @@
+{
+    "name": "AuthModule",
+    "alias": "authmodule",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AuthModule\\app\\Providers\\AuthModuleServiceProvider"
+    ],
+    "files": []
+}

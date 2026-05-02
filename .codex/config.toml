@@ -1,0 +1,4 @@
+[mcp_servers.laravel-boost]
+command = "php"
+args = ["artisan", "boost:mcp"]
+cwd = "C:\\Users\\ASUS\\OneDrive\\Desktop\\Test_AI_Agents\\Test_Laravel_Boost_with_RooCode\\test_boost_with_roocode"
